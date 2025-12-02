@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - DIJJ INSTITUTO</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="archivos.html" class="logo">
+                <span class="logo-mark">DIJJ</span><span class="logo-text">INSTITUTO</span>
+            </a>
+
+            <nav class="main-nav">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">☰</button>
+                <ul id="nav-list">
+                    <li><a href="archivos.html">Inicio</a></li>
+                    <li><a href="programas.html">Programas</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html" class="active">Contacto</a></li>
+                    <li><a href="inicio_sesion.html">Inicio Sesion</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTACTO -->
+    <main class="container contact-page">
+        <section class="section-top">
+            <h1>Contáctanos</h1>
+            <p class="lead">¿Tienes dudas o quieres inscribirte? Escríbenos y te responderemos muy pronto.</p>
+        </section>
+
+        <section class="contact-grid">
+            <!-- FORMULARIO -->
+            <form id="contact-form" class="contact-form" novalidate>
+                <label for="name">Nombre</label>
+                <input id="name" name="name" type="text" placeholder="Tu nombre" required>
+
+                <label for="email">Correo</label>
+                <input id="email" name="email" type="email" placeholder="tu@correo.com" required>
+
+                <label for="program">Programa de interés</label>
+                <select id="program" name="program" required>
+                    <option value="">-- Selecciona --</option>
+                    <option value="fullstack">Desarrollo Web Full Stack</option>
+                    <option value="uxui">Diseño UX/UI</option>
+                    <option value="marketing">Marketing Digital</option>
+                </select>
+
+                <label for="message">Mensaje</label>
+                <textarea id="message" name="message" rows="5" placeholder="Cuéntanos qué necesitas" required></textarea>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn primary">Enviar</button>
+                </div>
+
+                <p id="form-feedback" class="muted small" aria-live="polite"></p>
+            </form>
+
+            <!-- INFORMACIÓN DE CONTACTO -->
+            <aside class="contact-info">
+                <h3>Datos de contacto</h3>
+                <p>Email: <a href="mailto:dijj.instituto@gmail.com">dijj.instituto@gmail.com</a></p>
+                <p>Teléfono: +57 300 231 4567</p>
+
+                <h4>Ubicación</h4>
+                <p class="muted">Calle 102 sur #33-76, Medellín, Colombia</p>
+
+                <div class="map-placeholder" aria-hidden="true">MAPA</div>
+            </aside>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <strong>DIJJ INSTITUTO</strong>
+                <p class="muted">Formación práctica y creativa para talentos jóvenes.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="archivos.html">Inicio</a>
+                <a href="programas.html">Programas</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> DIJJ INSTITUTO. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

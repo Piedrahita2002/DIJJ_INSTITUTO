@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIJJ INSTITUTO - Inicio</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="archivos.html" class="logo" aria-label="DIJJ INSTITUTO">
+                <span class="logo-mark">DIJJ</span><span class="logo-text">INSTITUTO</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Menú principal">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">☰</button>
+                <ul id="nav-list">
+                    <li><a href="archivos.html" class="active">Inicio</a></li>
+                    <li><a href="programas.html">Programas</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="inicio_sesion.html">Inicio Sesion</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h1>Bienvenido a <span>DIJJ INSTITUTO</span></h1>
+                <p>Formación práctica y creativa para talentos jóvenes. Cursos cortos, proyectos reales y comunidad activa.</p>
+                <div class="hero-ctas">
+                    <a href="programas.html" class="btn" role="button">Ver programas</a>
+                    <a href="contacto.html" class="btn" role="button">Contáctanos</a>
+                </div>
+            </div>
+            <div class="hero-media">
+                <img src="Imagen Hero.jpeg" alt="Estudiantes aprendiendo" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAMAS DESTACADOS -->
+    <section class="featured-programs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Programas destacados</h2>
+                <p class="lead">Escoge lo que más se adapte a tus metas y crece con nosotros.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>Desarrollo Web Full Stack</h3>
+                    <p>Aprende a construir sitios y aplicaciones desde cero usando HTML, CSS, JavaScript y bases de datos.</p>
+                    <div class="card-actions">
+                        <a href="programas.html" class="btn btn-gradient small">Ver más</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Diseño UX/UI</h3>
+                    <p>Domina el arte de crear experiencias digitales efectivas y visualmente atractivas.</p>
+                    <div class="card-actions">
+                        <a href="programas.html" class="btn btn-gradient small">Ver más</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Marketing Digital</h3>
+                    <p>Conviértete en un estratega digital con conocimientos en redes, SEO y campañas en línea.</p>
+                    <div class="card-actions">
+                        <a href="programas.html" class="btn btn-gradient small">Ver más</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="testimonios">
+        <div class="container">
+            <h2 class="titulo-seccion">Lo que dicen nuestros estudiantes 💬</h2>
+
+            <div class="testimonios-grid">
+                <div class="testimonio">
+                    <p class="mensaje">“DIJJ cambió mi forma de aprender. Hoy tengo mi primer empleo como desarrollador.”</p>
+                    <p class="autor">— Andrés G.</p>
+                </div>
+
+                <div class="testimonio">
+                    <p class="mensaje">“El ambiente es increíble, los profes son muy cercanos y siempre te apoyan.”</p>
+                    <p class="autor">— Laura M.</p>
+                </div>
+
+                <div class="testimonio">
+                    <p class="mensaje">“Gracias a DIJJ, aprendí a diseñar interfaces profesionales desde cero.”</p>
+                    <p class="autor">— Felipe R.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <strong>DIJJ INSTITUTO</strong>
+                <p class="muted">Formación práctica y creativa para talentos jóvenes.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Enlaces del pie">
+                <a href="archivos.html">Inicio</a>
+                <a href="programas.html">Programas</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="footer-contact">
+                <p>Síguenos</p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> DIJJ INSTITUTO. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

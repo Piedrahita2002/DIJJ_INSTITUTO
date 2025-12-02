@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - DIJJ Instituto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="archivos.html" class="logo" aria-label="DIJJ INSTITUTO">
+                <span class="logo-mark">DIJJ</span><span class="logo-text">INSTITUTO</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Menú principal">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">☰</button>
+                <ul id="nav-list">
+                    <li><a href="archivos.html" class="active">Inicio</a></li>
+                    <li><a href="programas.html">Programas</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="inicio_sesion.html">Inicio Sesion</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="login-container">
+        <h2>Iniciar Sesión</h2>
+
+        <form onsubmit="redirigirUsuario(event)">
+            <label for="email">Correo:</label>
+            <input type="email" id="email" required>
+
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" required>
+
+            <label for="role">Seleccione un rol:</label>
+            <select id="role" required>
+            <option value="">-- Seleccione --</option>
+            <option value="dashboard-estudiante.html">Estudiante</option>
+            <option value="dashboard-admin.html">Administrativo</option>
+        </select>
+
+            <button type="submit">Ingresar</button>
+        </form>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <strong>DIJJ INSTITUTO</strong>
+                <p class="muted">Formación práctica y creativa para talentos jóvenes.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="archivos.html">Inicio</a>
+                <a href="programas.html">Programas</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> DIJJ INSTITUTO. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        function redirigirUsuario(e) {
+            e.preventDefault(); // Evita recargar la página
+            const rolSeleccionado = document.getElementById("role").value;
+            if (rolSeleccionado) {
+                window.location.href = rolSeleccionado;
+            }
+        }
+    </script>
+
+</body>
+
+</html>
